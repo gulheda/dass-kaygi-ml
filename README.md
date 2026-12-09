@@ -22,6 +22,7 @@ cevap süreleri ve web sitesine ait teknik bilgiler modele **girmez** (ayrıntı
 |---|---|
 | [`01_veri_tanima_ve_temizlik.ipynb`](notebooks/01_veri_tanima_ve_temizlik.ipynb) | Veri tanıma, gizli eksik değerler, aykırı değerler, satır bazlı temizlik, hedeflerin hesaplanması |
 | [`02_siniflandirma.ipynb`](notebooks/02_siniflandirma.ipynb) | Kaygı düzeyi (5 sınıf): baseline, lojistik regresyon, yapay sinir ağı (MLP), CV, karmaşıklık matrisi |
+| [`03_regresyon.ipynb`](notebooks/03_regresyon.ipynb) | Depresyon puanı (0–42): baseline, Ridge, yapay sinir ağı (MLP), MAE/MSE/RMSE/R², gerçek–tahmin grafiği |
 
 ## Çalıştırma
 
@@ -35,7 +36,7 @@ git clone https://github.com/gulheda/dass-kaygi-ml.git
 cd dass-kaygi-ml
 pip install -r requirements.txt
 cd notebooks
-jupyter notebook   # defterleri 01 → 02 sırasıyla çalıştırın
+jupyter notebook   # defterleri 01 → 02 → 03 sırasıyla çalıştırın
 ```
 
 ## Yeniden üretilebilirlik
