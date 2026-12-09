@@ -1,0 +1,7 @@
+# Veri: kaynaktan indirilir / defterlerle üretilir
+data/
+# Ödev yönergesi (hocanın belgesi) yayımlanmaz
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
