@@ -5,3 +5,5 @@ data/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+# Rapor hazırlık notları (yalnız yerel)
+rapor_hazirlik/
